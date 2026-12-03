@@ -1,6 +1,14 @@
-# 蛋糕助手 CakeHelper v0.3.0
+# 蛋糕助手 CakeHelper v0.3.1
 
 开罗《创意蛋糕店》的离线攻略悬浮窗。基于用户提供的 v0.1.5 APK 恢复，保留原始 190 条攻略（19 加成、24 进化配方、5 示例、10 食材分类、132 按盘配方）和 10 种盘子；未修改原始数据库或对其游戏真实性作新的验证。
+
+## v0.3.1 真机兼容性修复
+
+- 根据用户 v0.3.0 真机反馈，替换推荐页和进化路线的六个系统 HTML 下拉选择器，使用 WebView 内部可滚动选择面板；可直接点击选项、取消或点遮罩关闭，不需要获取系统窗口焦点。
+- 原悬浮窗默认使用 `FLAG_NOT_FOCUSABLE | FLAG_NOT_TOUCH_MODAL`。保留该设计，避免默认抢占游戏的输入焦点；点击原生顶部「搜索」仍可开启键盘，但不再强制跳离当前助手页面，会优先聚焦当前输入项。点「锁定」可恢复不抢占输入的模式。
+- 原生顶部四个按钮由固定 32dp 改为 `WRAP_CONTENT`，移除主题默认按钮内边距，保留原生颜色及拖动、放大、收起、关闭行为。采用 `tools/patch_host.py` 对确定的 v0.1.5 DEX 执行等长指令修补，校验原始 SHA-256、指令布局并更新 DEX 摘要及校验值。原生源码仍未恢复。
+- 微调小窗顶部导航、搜索入口和选择面板的布局，避免窄窗下选项被遮挡。
+- 版本号 0.3.1，versionCode=9；包名与 v0.3.0 相同，构建时使用原签名密钥则可覆盖升级；保留现有存储键与攻略数据。
 
 ## v0.3.0 新功能
 
@@ -19,9 +27,9 @@
 - `src/guide.html`、`guide.css`、`guide.js`：界面及原攻略功能。
 - `src/planner.js`：档案、推荐、进化路线、有限规则提示和专注制作。
 - `src/guide.json`、`plates.json`：原始数据，保持不变。
-- `tools/build.py`：生成内联离线页面、重打包并签名 APK。
+- `tools/build.py`、`tools/patch_host.py`：生成内联离线页面、修补已知版本的原生工具栏、重打包并签名 APK。
 - `tools/verify.py`：独立校验 APK v2 签名、摘要、ZIP CRC、DEX 校验值。
-- `tests/test_ui.py`、`tests/test_planner.py`：浏览器交互回归测试。
+- `tests/test_ui.py`、`tests/test_planner.py`、`tests/test_overlay_picker.py`：浏览器交互回归与模拟无焦点移动端选择器测试。
 - `original/`：原始 APK；`dist/`：版本安装包。
 
 ## 构建和测试
@@ -31,15 +39,16 @@ Python 3.10+，安装 `requirements.txt`。构建不需要 Android SDK。使用�
 ```sh
 python -m pip install -r requirements.txt
 python tools/build.py --key /安全路径/cakehelper-signing.pem
-python tools/verify.py dist/CakeHelper-v0.3.0.apk
+python tools/verify.py dist/CakeHelper-v0.3.1.apk
 python -m pip install playwright
 # 安装 Chromium 并指定实际路径（默认 /usr/bin/chromium）
 CHROMIUM=/usr/bin/chromium python tests/test_ui.py
 CHROMIUM=/usr/bin/chromium python tests/test_planner.py
+CHROMIUM=/usr/bin/chromium python tests/test_overlay_picker.py
 ```
 
-可选：`CAKE_SCREENSHOTS=/已存在的目录` 生成测试界面截图。v0.3.0 默认包名与 v0.2.0 相同（`com.cakehelper.guide20`），versionCode=8，版本名 0.3.0，保留原宿主 DEX。v0.1.5 原版使用另一包名，可以并存。不要卸载 v0.2.0 后再升级，否则可能丢失本地记录。若使用非同一签名密钥，Android 会拒绝覆盖安装。
+可选：`CAKE_SCREENSHOTS=/已存在的目录` 生成测试界面截图。v0.3.1 默认包名与 v0.2.0 / v0.3.0 相同（`com.cakehelper.guide20`），versionCode=9，版本名 0.3.1，保留原宿主并修补原生工具栏。v0.1.5 原版使用另一包名，可以并存。不要卸载 v0.2.0 后再升级，否则可能丢失本地记录。若使用非同一签名密钥，Android 会拒绝覆盖安装。
 
 ## 验证状态
 
-Chromium 浏览器运行旧版回归测试和新增档案/推荐/路线/备份/筛选/持久化/窄屏测试通过；APK 独立签名和完整性检查通过。Android 真机安装与悬浮窗权限、WebView 持久化等仍待实测。未使用官方 Android SDK / apksigner。玩家分享不代表官方确认，规则推导需游戏内核实。
+Chromium 浏览器运行旧版回归测试、档案/推荐/路线/备份/筛选/持久化/窄屏测试，以及 v0.3.1 移动端触控、模拟不可获取焦点时的六类选择器、取消与滚动测试通过；APK 独立签名和完整性检查通过。v0.3.0 用户已真机运行；v0.3.1 的 Android 真机覆盖安装、悬浮窗及原生按钮显示仍待复测。未使用官方 Android SDK / apksigner。玩家分享不代表官方确认，规则推导需游戏内核实。

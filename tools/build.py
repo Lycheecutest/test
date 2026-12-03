@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the WebView assets, retain the original compiled Android host, sign APK v2.
+"""Rebuild WebView assets, patch the known original Android toolbar, sign APK v2.
 Requires Python 3.10+ and cryptography. No Android SDK needed for this rebuild.
 """
 from __future__ import annotations
@@ -8,6 +8,7 @@ from cryptography import x509
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import padding, rsa
 from cryptography.x509.oid import NameOID
+from patch_host import patch_overlay_toolbar
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 U32=lambda v:struct.pack('<I',v)
 U64=lambda v:struct.pack('<Q',v)
@@ -26,7 +27,7 @@ def render(src=ROOT/'src'):
 def patch_manifest(b,parallel):
     # Original AXML has UTF-8 strings. Fixed-length substitutions preserve offsets.
     assert b.count(b'0.1.5\x00')==1
-    b=b.replace(b'0.1.5\x00',b'0.3.0\x00')
+    b=b.replace(b'0.1.5\x00',b'0.3.1\x00')
     if parallel:
         assert b.count(b'com.cakehelper.overlay\x00')==1
         b=b.replace(b'com.cakehelper.overlay\x00',b'com.cakehelper.guide20\x00')
@@ -45,16 +46,18 @@ def patch_manifest(b,parallel):
                 _,nm,_,_,_,tp,value=struct.unpack_from('<IIIHBBI',b,a)
                 if nm==5:
                     assert tp==0x10 and value==6
-                    struct.pack_into('<I',b,a+16,8);return bytes(b)
+                    struct.pack_into('<I',b,a+16,9);return bytes(b)
             raise ValueError('versionCode missing')
         off+=size
     raise ValueError('manifest element missing')
 
 def patch_dex(b,parallel):
-    if not parallel:return b
-    old=b'package:com.cakehelper.overlay\x00'; new=b'package:com.cakehelper.guide20\x00'
-    assert len(old)==len(new) and b.count(old)==1
-    b=bytearray(b.replace(old,new)); b[12:32]=hashlib.sha1(b[32:]).digest(); struct.pack_into('<I',b,8,zlib.adler32(b[12:])&0xffffffff)
+    b=patch_overlay_toolbar(b)
+    if parallel:
+        old=b'package:com.cakehelper.overlay\x00'; new=b'package:com.cakehelper.guide20\x00'
+        assert len(old)==len(new) and b.count(old)==1
+        b=b.replace(old,new)
+    b=bytearray(b); b[12:32]=hashlib.sha1(b[32:]).digest(); struct.pack_into('<I',b,8,zlib.adler32(b[12:])&0xffffffff)
     return bytes(b)
 
 def unsigned(original,parallel):
@@ -101,7 +104,7 @@ def sign(b,key,cert):
     eocd=bytearray(b[e:]);struct.pack_into('<I',eocd,16,c+len(block));return b[:c]+block+b[c:e]+eocd
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.0.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.1.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
     key,cert=keypair(a.key);b=sign(unsigned(a.original,not a.same_package),key,cert);a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_bytes(b)
     print(f'{a.out} {len(b)} bytes SHA256 {hashlib.sha256(b).hexdigest()}')
 if __name__=='__main__':main()
