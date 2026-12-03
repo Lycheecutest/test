@@ -1,6 +1,25 @@
-# 蛋糕助手 CakeHelper v0.3.1
+# 蛋糕助手 CakeHelper v0.3.2
 
 开罗《创意蛋糕店》的离线攻略悬浮窗。基于用户提供的 v0.1.5 APK 恢复，保留原始 190 条攻略（19 加成、24 进化配方、5 示例、10 食材分类、132 按盘配方）和 10 种盘子；未修改原始数据库或对其游戏真实性作新的验证。
+
+## v0.3.2 图鉴与版本环境
+
+- 独立图鉴不再从现有配方反推食材列表：国际版 Wiki 参考为 48 种装饰、20 种酱汁、26 种基底、10 种盘子；另列 2020 年旧国服奶酪会员系列 8 种基底，以及日文资料的 1 个待核实食材。**这不是雷霆 1.0.8 官方逐项核验的完整清单**。保留原始 190 条攻略，另加入 4 条初始食材替代示例（国际版/日文规则推导，当前游戏未实测），合计 194 条。
+- 版本选择：雷霆国服 Android 1.0.8（默认，官方 TapTap 2024-03-15 发布信息）、其他雷霆国服/iOS、国际版、日文版、2020 年旧国服会员环境、其他/未知。每个环境的解锁档案独立保存；收藏及步骤勾选共享。可切换当前环境参考或全部版本资料。当前环境参考不是精确兼容清单：未核实的普通图鉴仍作为明确标注的跨版本参考；旧会员与待核实额外项目默认不混入当前范围。可用性以实际玩家档案确认；来源未注明构建的玩家配方不得称作版本实测。
+- 每项图鉴及配方标出来源/版本证据，盘子加入国际版解锁参考。具体证据及链接见 `src/catalog.json`，助手进度档案可展开数据来源。旧国服 2020 年资料和雷霆 2023 年上线后的国服资料分开；保守处理水果可丽饼与 Grapefruit（葡萄柚）的未核实对应，不自动合并玩家确认。
+- 解锁状态包含未知、未解锁、已解锁/可选、本版本没有；基底另有已发现但尚不可选。只有玩家确认才记录不存在；未解锁或未知不等同不存在。已发现、已可选的基底不再成为解锁目标；已可选基底仍作为制作起点。新基底按实际条件、原攻略证据和制作次数推荐，每个目标选择最佳已有示例，不是全局最优计算。明确不存在的食材、基底、盘子排除出推荐。发现成品后可能仍需等待或购买基底，不能立即假定下一轮可用。
+- 盘子容量 +1 依据国际版资料改为统一升级状态，旧版相互矛盾的独立升级数据迁移为未知，请按当前游戏确认。新增 4 条初始食材替代示例，初始项目批量标记必须由用户逐项确认。
+- 保留 v0.3.1 窗口内选择器与工具栏修补。版本名 0.3.2，versionCode=10；同包名及同签名构建可尝试覆盖安装。Android 真机尚未验证。
+
+### 版本资料
+
+- 雷霆 Android：https://www.taptap.cn/app/60908
+- 雷霆 iOS：https://apps.apple.com/cn/app/id6456750465
+- 国服前期攻略（2023，作者明确注明雷霆版本）：https://www.taptap.cn/moment/464790923767710900
+- 国际版图鉴：https://kairosoft.wiki.gg/wiki/Ingredients_(Bonbon_Cakery)
+- 国际版进化规则：https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)
+- 日文资料：https://wikiwiki.jp/kairoparknew/okashi/05
+- 旧国服会员攻略（2020）：https://www.bilibili.com/video/BV1f64y1M7iw/
 
 ## v0.3.1 真机兼容性修复
 
@@ -26,7 +45,7 @@
 
 - `src/guide.html`、`guide.css`、`guide.js`：界面及原攻略功能。
 - `src/planner.js`：档案、推荐、进化路线、有限规则提示和专注制作。
-- `src/guide.json`、`plates.json`：原始数据，保持不变。
+- `src/guide.json`：保留原版 190 条攻略。`src/plates.json`：盘子基础数据及国际版来源。`src/catalog.json`：独立图鉴、版本证据、4 条额外推导示例。
 - `tools/build.py`、`tools/patch_host.py`：生成内联离线页面、修补已知版本的原生工具栏、重打包并签名 APK。
 - `tools/verify.py`：独立校验 APK v2 签名、摘要、ZIP CRC、DEX 校验值。
 - `tests/test_ui.py`、`tests/test_planner.py`、`tests/test_overlay_picker.py`：浏览器交互回归与模拟无焦点移动端选择器测试。
@@ -39,16 +58,21 @@ Python 3.10+，安装 `requirements.txt`。构建不需要 Android SDK。使用�
 ```sh
 python -m pip install -r requirements.txt
 python tools/build.py --key /安全路径/cakehelper-signing.pem
-python tools/verify.py dist/CakeHelper-v0.3.1.apk
+python tools/verify.py dist/CakeHelper-v0.3.2.apk
 python -m pip install playwright
 # 安装 Chromium 并指定实际路径（默认 /usr/bin/chromium）
 CHROMIUM=/usr/bin/chromium python tests/test_ui.py
 CHROMIUM=/usr/bin/chromium python tests/test_planner.py
 CHROMIUM=/usr/bin/chromium python tests/test_overlay_picker.py
+CHROMIUM=/usr/bin/chromium python tests/test_catalog.py
+CHROMIUM=/usr/bin/chromium python tests/test_versions.py
 ```
 
 可选：`CAKE_SCREENSHOTS=/已存在的目录` 生成测试界面截图。v0.3.1 默认包名与 v0.2.0 / v0.3.0 相同（`com.cakehelper.guide20`），versionCode=9，版本名 0.3.1，保留原宿主并修补原生工具栏。v0.1.5 原版使用另一包名，可以并存。不要卸载 v0.2.0 后再升级，否则可能丢失本地记录。若使用非同一签名密钥，Android 会拒绝覆盖安装。
 
 ## 验证状态
+
+v0.3.2：旧功能回归、助手交互、小窗无焦点选择器、图鉴覆盖与别名迁移、解锁目标去重、已发现与可选分离、版本标签和范围、明确不存在排除、各版本档案隔离及备份测试均通过。APK v2 签名和内容校验通过；未对雷霆 1.0.8 的每项数据做真机实测。
+
 
 Chromium 浏览器运行旧版回归测试、档案/推荐/路线/备份/筛选/持久化/窄屏测试，以及 v0.3.1 移动端触控、模拟不可获取焦点时的六类选择器、取消与滚动测试通过；APK 独立签名和完整性检查通过。v0.3.0 用户已真机运行；v0.3.1 的 Android 真机覆盖安装、悬浮窗及原生按钮显示仍待复测。未使用官方 Android SDK / apksigner。玩家分享不代表官方确认，规则推导需游戏内核实。

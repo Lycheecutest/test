@@ -16,10 +16,15 @@ LP=lambda b:U32(len(b))+b
 MAGIC=b'APK Sig Block 42'
 ALG=0x0103 # RSASSA-PKCS1-v1_5 with SHA-256
 
+def merged_guide(src=ROOT/'src'):
+    data=json.loads((src/'guide.json').read_text());catalog=json.loads((src/'catalog.json').read_text());data['plates'].extend(catalog.get('unlockExamples',[]))
+    ids=[x['id'] for group in data.values() for x in group];assert len(ids)==len(set(ids)), 'duplicate guide IDs'
+    return data
+
 def render(src=ROOT/'src'):
     values={'CSS':(src/'guide.css').read_text(),'JS':(src/'planner.js').read_text()+'\n'+(src/'guide.js').read_text()}
-    for key,name in [('DATA','guide.json'),('PLATES','plates.json')]:
-        values[key]=json.dumps(json.loads((src/name).read_text()),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    for key,name in [('DATA','guide.json'),('PLATES','plates.json'),('CATALOG','catalog.json')]:
+        values[key]=json.dumps(merged_guide(src) if key=='DATA' else json.loads((src/name).read_text()),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     s=(src/'guide.html').read_text()
     for k,v in values.items():s=s.replace('/*__'+k+'__*/',v)
     return s.encode()
@@ -27,7 +32,7 @@ def render(src=ROOT/'src'):
 def patch_manifest(b,parallel):
     # Original AXML has UTF-8 strings. Fixed-length substitutions preserve offsets.
     assert b.count(b'0.1.5\x00')==1
-    b=b.replace(b'0.1.5\x00',b'0.3.1\x00')
+    b=b.replace(b'0.1.5\x00',b'0.3.2\x00')
     if parallel:
         assert b.count(b'com.cakehelper.overlay\x00')==1
         b=b.replace(b'com.cakehelper.overlay\x00',b'com.cakehelper.guide20\x00')
@@ -46,7 +51,7 @@ def patch_manifest(b,parallel):
                 _,nm,_,_,_,tp,value=struct.unpack_from('<IIIHBBI',b,a)
                 if nm==5:
                     assert tp==0x10 and value==6
-                    struct.pack_into('<I',b,a+16,9);return bytes(b)
+                    struct.pack_into('<I',b,a+16,10);return bytes(b)
             raise ValueError('versionCode missing')
         off+=size
     raise ValueError('manifest element missing')
@@ -63,7 +68,7 @@ def patch_dex(b,parallel):
 def unsigned(original,parallel):
     with zipfile.ZipFile(original) as old:
         assert old.testzip() is None
-        data={'AndroidManifest.xml':patch_manifest(old.read('AndroidManifest.xml'),parallel),'classes.dex':patch_dex(old.read('classes.dex'),parallel),'assets/guide.html':render(),'assets/guide.json':(ROOT/'src/guide.json').read_bytes()}
+        data={'AndroidManifest.xml':patch_manifest(old.read('AndroidManifest.xml'),parallel),'classes.dex':patch_dex(old.read('classes.dex'),parallel),'assets/guide.html':render(),'assets/guide.json':json.dumps(merged_guide(),ensure_ascii=False,separators=(',',':')).encode()}
     out=io.BytesIO()
     with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for name,value in data.items():
@@ -104,7 +109,7 @@ def sign(b,key,cert):
     eocd=bytearray(b[e:]);struct.pack_into('<I',eocd,16,c+len(block));return b[:c]+block+b[c:e]+eocd
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.1.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.2.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
     key,cert=keypair(a.key);b=sign(unsigned(a.original,not a.same_package),key,cert);a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_bytes(b)
     print(f'{a.out} {len(b)} bytes SHA256 {hashlib.sha256(b).hexdigest()}')
 if __name__=='__main__':main()

@@ -17,3 +17,7 @@
 .brand{min-height:28px;gap:5px}.brand strong{line-height:1.4}.icon{min-height:30px;width:32px;flex:none}nav button{min-height:31px;padding:6px 1px;line-height:1.35}nav{gap:2px}.toolbar .select{min-height:35px;line-height:1.4}.field>span{flex:none}
 @media(max-width:250px){.brand{gap:4px}.brand small{display:none}.brand strong{margin-right:auto}.picker-overlay{padding:5px}.picker-head{padding:6px 8px}.picker-option{padding:8px;min-height:38px}.picker-trigger{padding:7px;min-height:35px}nav button{font-size:10px}}
 @media(max-height:260px){.brand{display:flex;min-height:24px;margin:0 0 3px}.brand strong{font-size:12px}.brand-mark{font-size:12px}.brand small{display:none}.brand strong{margin-right:auto}.icon{height:24px;min-height:24px;width:27px;font-size:19px}nav button{min-height:26px;padding:4px 1px}.picker-head{padding:5px 8px}.picker-head button{min-height:29px}.picker-overlay{padding:4px}}
+
+.environment-bar{padding:8px 10px;background:var(--card,#fffdf8);border:1px solid var(--line,#e5ded5);border-radius:10px;margin:0 0 8px;display:flex;flex-direction:column;gap:5px}.environment-bar .field{margin:0}.environment-bar .subtabs{margin:0}.environment-bar .muted{margin:0;font-size:11px}.environment-bar .picker-trigger{min-width:0}.environment-bar .picker-value{overflow-wrap:anywhere}
+
+.subtabs.many{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.subtabs.many .chip{min-height:30px}

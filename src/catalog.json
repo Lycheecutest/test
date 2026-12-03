@@ -1,0 +1,1312 @@
+{
+  "sources": [
+    {
+      "name": "Kairosoft Wiki · 国际版食材图鉴",
+      "url": "https://kairosoft.wiki.gg/wiki/Ingredients_(Bonbon_Cakery)"
+    },
+    {
+      "name": "日文攻略 Wiki · 食材",
+      "url": "https://wikiwiki.jp/kairoparknew/okashi/05"
+    },
+    {
+      "name": "九游 · 中文食材分类",
+      "url": "https://www.9game.cn/news/7081852.html"
+    },
+    {
+      "name": "国服会员专属基底视频目录",
+      "url": "https://www.bilibili.com/video/BV1f64y1M7iw/"
+    },
+    {
+      "name": "雷霆国服 Android 1.0.8 官方发布信息",
+      "url": "https://www.taptap.cn/app/60908",
+      "environment": "cn108",
+      "date": "2024-03-15"
+    },
+    {
+      "name": "雷霆国服 iOS 官方版本记录",
+      "url": "https://apps.apple.com/cn/app/id6456750465",
+      "environment": "cnother",
+      "date": "2024-03-14"
+    },
+    {
+      "name": "2023 年国服新手攻略（作者注明国服）",
+      "url": "https://www.taptap.cn/moment/464790923767710900",
+      "environment": "cnother",
+      "date": "2023-10-25"
+    },
+    {
+      "name": "国际版基底进化规则",
+      "url": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)",
+      "environment": "intl"
+    }
+  ],
+  "materials": [
+    {
+      "name": "芝麻",
+      "en": "Sesame",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "大草莓",
+      "en": "Big Berry",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "鲜奶油",
+      "en": "Cream",
+      "kind": "装饰",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力棒",
+      "en": "Choco Sticks",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "金平糖",
+      "en": "Sugar Candy",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "三瓣草莓",
+      "en": "Triple Berry",
+      "kind": "装饰",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "超级巧克力",
+      "en": "Choco Deluxe",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "糖工艺品",
+      "en": "Candy Drizzle",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力板",
+      "en": "Choco Logo",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "装饰奶油",
+      "en": "Cream Frosting",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "薄荷叶",
+      "en": "Mint Leaf",
+      "kind": "装饰",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "杏仁",
+      "en": "Almonds",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "哈密瓜",
+      "en": "Melon Balls",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "水果山",
+      "en": "Fruit Medley",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "很多草莓",
+      "en": "Lots of Berries",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "蓝莓",
+      "en": "Blueberry",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "香蕉",
+      "en": "Banana",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "粉色胡椒",
+      "en": "Pink Peppercorns",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "椰果",
+      "en": "Nata de Coco",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "整颗栗子",
+      "en": "Chestnut",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "栗子奶油",
+      "en": "Chestnut Cream",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力加工·极",
+      "en": "Choco Curls B",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "王冠曲奇",
+      "en": "Crown Cookie",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "砂糖开罗",
+      "en": "Sugar Kairo",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "黄豆粉",
+      "en": "Soy Flour",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "装饰冰淇淋",
+      "en": "Single Scoop",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "紫薯泥",
+      "en": "Yam Cream",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "猕猴桃",
+      "en": "Kiwi",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "薰衣草巧克力",
+      "en": "Lavender Choco",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "抹茶粉",
+      "en": "Matcha",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "大薄荷",
+      "en": "Big Mint",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力喷剂",
+      "en": "Sprinkles",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "葡萄",
+      "en": "Grape",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "樱桃",
+      "en": "Cherry",
+      "kind": "装饰",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力",
+      "en": "Choco Drizzle",
+      "kind": "装饰",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "黄金糖衣丸",
+      "en": "Gold Sprinkles",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "白银糖衣丸",
+      "en": "Silver Sprinkles",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "可可粉",
+      "en": "Cocoa Powder",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "金箔",
+      "en": "Gold Leaf",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "星星曲奇",
+      "en": "Star Cookie",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "无糖鲜奶油",
+      "en": "Rich Cream",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "糖米糕",
+      "en": "Rice Puffs",
+      "kind": "装饰",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "琥珀糖",
+      "en": "Hard Candy",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "黄莺黄豆粉",
+      "en": "Green Soy Flour",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "抹茶巧克力",
+      "en": "Matcha Choco",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "水果可丽饼",
+      "en": "Grapefruit",
+      "kind": "装饰",
+      "bigOnly": true,
+      "note": "国际资料为 Grapefruit（葡萄柚）；中文攻略使用水果可丽饼，汉化对应待真机核对。",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力卷",
+      "en": "Choco Straws",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "松露巧克力",
+      "en": "Truffle",
+      "kind": "装饰",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "草莓酱",
+      "en": "Berry Sauce",
+      "kind": "酱汁",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "黑糖酱",
+      "en": "Molasses",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "打泡鲜奶",
+      "en": "Whipped Cream",
+      "kind": "酱汁",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "豆沙",
+      "en": "Anko",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "玫瑰水",
+      "en": "Rose Water",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "香草精",
+      "en": "Vanilla Extract",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "黑胡椒酱",
+      "en": "Tabasco",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "蓝莓酱",
+      "en": "Blueberry (Syrup)",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "牛奶蛋糊",
+      "en": "Custard",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "枫糖浆",
+      "en": "Maple Syrup",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "浓缩巧克力",
+      "en": "Choco Extract",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "抹茶酱",
+      "en": "Matcha Syrup",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "苦瓜汁",
+      "en": "Gourd Juice",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "椰奶",
+      "en": "Coconut Milk",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "咖啡浆",
+      "en": "Coffee Syrup",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "南瓜泥",
+      "en": "Pumpkin Puree",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "终极巧克力",
+      "en": "Choco Syrup",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "木莓酱",
+      "en": "Raspberry Sauce",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "猕猴桃酱",
+      "en": "Kiwi Sauce",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "热带水果酱",
+      "en": "Tropical Sauce",
+      "kind": "酱汁",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    }
+  ],
+  "bases": [
+    {
+      "name": "海绵蛋糕",
+      "en": "Sponge Cake",
+      "kind": "基底",
+      "initial": true,
+      "sourceScopes": [
+        "intl",
+        "cnother"
+      ],
+      "versionEvidence": "国际版及雷霆官方游戏介绍提及；1.0.8 可用性待确认"
+    },
+    {
+      "name": "果冻",
+      "en": "Jelly",
+      "kind": "基底",
+      "note": "第1年6月前后",
+      "sourceScopes": [
+        "intl"
+      ],
+      "versionEvidence": "国际版图鉴；具体版本未核实"
+    },
+    {
+      "name": "香草冰淇淋",
+      "en": "Vanilla Ice Cream",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "泡芙",
+      "en": "Cream Puff",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巧克力蛋糕",
+      "en": "Chocolate Cake",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "萨赫蛋糕",
+      "en": "Choco Torte",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "甜甜圈",
+      "en": "Donut",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "布丁",
+      "en": "Pudding",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "奶油蛋糕",
+      "en": "Shortcake",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "cnother"
+      ],
+      "versionEvidence": "国际版及雷霆官方游戏介绍提及；1.0.8 可用性待确认"
+    },
+    {
+      "name": "年轮蛋糕",
+      "en": "Baumkuchen",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "开罗蛋糕",
+      "en": "Kairo Imo Yokan",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "提拉米苏",
+      "en": "Tiramisu",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "鲜奶冻",
+      "en": "Panna Cotta",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "超大布丁",
+      "en": "Big Pudding",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "巴伐利亚布丁",
+      "en": "Bavarian Cream",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "蜂蜜奶香蛋糕",
+      "en": "Cheesecake",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "歪罗蛋糕",
+      "en": "Wairo Cake",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "裱花蛋糕",
+      "en": "3-Layer Cake",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "树干蛋糕",
+      "en": "Yule Log",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "马卡龙塔",
+      "en": "Macaron Tower",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "奶黄派",
+      "en": "Tart",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "草莓冰沙",
+      "en": "Gelato / Granita",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "大巴菲",
+      "en": "Big Sundae",
+      "kind": "基底",
+      "bigOnly": true,
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "拿破仑千层",
+      "en": "Napoleon",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "瑞士卷",
+      "en": "Cake Roll",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "华夫饼",
+      "en": "Waffle",
+      "kind": "基底",
+      "sourceScopes": [
+        "intl",
+        "legacycn"
+      ],
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+    },
+    {
+      "name": "奶酪",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "松饼",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "芝士蛋糕",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "舒芙蕾",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "长崎蛋糕",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "黑森林蛋糕",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "牛角包",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    },
+    {
+      "name": "熔岩蛋糕",
+      "kind": "基底",
+      "variant": "国服会员系列",
+      "note": "2020 年旧国服奶酪系列；雷霆 1.0.8 和国际版是否存在未证实，默认不纳入当前版本推荐。",
+      "sourceScopes": [
+        "legacycn"
+      ],
+      "versionEvidence": "旧国服会员资料（2020）；雷霆版未核实"
+    }
+  ],
+  "unconfirmed": [
+    {
+      "name": "巧克力加工·技",
+      "kind": "装饰",
+      "variant": "待核实",
+      "note": "日文攻略另列一项可能的食材，尚无可靠中文版对应；不计入68种。",
+      "sourceScopes": [
+        "jp"
+      ],
+      "versionEvidence": "日文攻略候选；名称及版本对应未核实"
+    }
+  ],
+  "unlockExamples": [
+    {
+      "id": "p133",
+      "name": "解锁·奶油蛋糕（初始食材）",
+      "body": "基底：海绵蛋糕\n目标成品：奶油蛋糕\n1. 打泡鲜奶 → 2. 三瓣草莓",
+      "note": "按国际版及日文 Wiki 的系别规则生成的初始食材替代示例；未在玩家游戏版本内实测，请核对实际进化。来源：https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)；https://wikiwiki.jp/kairoparknew/okashi/08",
+      "tags": [
+        "盘子适配参考",
+        "进化基底",
+        "规则推导",
+        "2次装饰",
+        "初始食材"
+      ],
+      "plate": "",
+      "originalPlate": "",
+      "base": "海绵蛋糕",
+      "steps": [
+        "打泡鲜奶",
+        "三瓣草莓"
+      ],
+      "goal": "进化基底",
+      "verified": false,
+      "sourceType": "规则推导",
+      "compatiblePlates": [
+        "普通蛋糕盘",
+        "和风盘",
+        "多彩盘",
+        "蛋糕大盘",
+        "甜品盘",
+        "优雅盘",
+        "漆器盘",
+        "冠军盘",
+        "银河盘",
+        "宇宙盘"
+      ],
+      "upgrade": false,
+      "preSauce": "",
+      "usedSlots": 2,
+      "versionEvidence": "国际版/日文规则推导；雷霆 1.0.8 未实测",
+      "sourceScopes": [
+        "intl",
+        "jp"
+      ]
+    },
+    {
+      "id": "p134",
+      "name": "解锁·巧克力蛋糕（初始食材）",
+      "body": "基底：海绵蛋糕\n目标成品：巧克力蛋糕\n1. 巧克力 → 2. 巧克力",
+      "note": "按国际版及日文 Wiki 的系别规则生成的初始食材替代示例；未在玩家游戏版本内实测，请核对实际进化。来源：https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)；https://wikiwiki.jp/kairoparknew/okashi/08",
+      "tags": [
+        "盘子适配参考",
+        "进化基底",
+        "规则推导",
+        "2次装饰",
+        "初始食材"
+      ],
+      "plate": "",
+      "originalPlate": "",
+      "base": "海绵蛋糕",
+      "steps": [
+        "巧克力",
+        "巧克力"
+      ],
+      "goal": "进化基底",
+      "verified": false,
+      "sourceType": "规则推导",
+      "compatiblePlates": [
+        "普通蛋糕盘",
+        "和风盘",
+        "多彩盘",
+        "蛋糕大盘",
+        "甜品盘",
+        "优雅盘",
+        "漆器盘",
+        "冠军盘",
+        "银河盘",
+        "宇宙盘"
+      ],
+      "upgrade": false,
+      "preSauce": "",
+      "usedSlots": 2,
+      "versionEvidence": "国际版/日文规则推导；雷霆 1.0.8 未实测",
+      "sourceScopes": [
+        "intl",
+        "jp"
+      ]
+    },
+    {
+      "id": "p135",
+      "name": "解锁·巴伐利亚布丁（初始食材）",
+      "body": "基底：果冻\n目标成品：巴伐利亚布丁\n1. 樱桃 → 2. 鲜奶油",
+      "note": "按国际版及日文 Wiki 的系别规则生成的初始食材替代示例；未在玩家游戏版本内实测，请核对实际进化。来源：https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)；https://wikiwiki.jp/kairoparknew/okashi/08",
+      "tags": [
+        "盘子适配参考",
+        "进化基底",
+        "规则推导",
+        "2次装饰",
+        "初始食材"
+      ],
+      "plate": "",
+      "originalPlate": "",
+      "base": "果冻",
+      "steps": [
+        "樱桃",
+        "鲜奶油"
+      ],
+      "goal": "进化基底",
+      "verified": false,
+      "sourceType": "规则推导",
+      "compatiblePlates": [
+        "普通蛋糕盘",
+        "和风盘",
+        "多彩盘",
+        "蛋糕大盘",
+        "甜品盘",
+        "优雅盘",
+        "漆器盘",
+        "冠军盘",
+        "银河盘",
+        "宇宙盘"
+      ],
+      "upgrade": false,
+      "preSauce": "",
+      "usedSlots": 2,
+      "versionEvidence": "国际版/日文规则推导；雷霆 1.0.8 未实测",
+      "sourceScopes": [
+        "intl",
+        "jp"
+      ]
+    },
+    {
+      "id": "p136",
+      "name": "解锁·香草冰淇淋（初始食材）",
+      "body": "基底：果冻\n目标成品：香草冰淇淋\n1. 打泡鲜奶 → 2. 打泡鲜奶",
+      "note": "按国际版及日文 Wiki 的系别规则生成的初始食材替代示例；未在玩家游戏版本内实测，请核对实际进化。来源：https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)；https://wikiwiki.jp/kairoparknew/okashi/08",
+      "tags": [
+        "盘子适配参考",
+        "进化基底",
+        "规则推导",
+        "2次装饰",
+        "初始食材"
+      ],
+      "plate": "",
+      "originalPlate": "",
+      "base": "果冻",
+      "steps": [
+        "打泡鲜奶",
+        "打泡鲜奶"
+      ],
+      "goal": "进化基底",
+      "verified": false,
+      "sourceType": "规则推导",
+      "compatiblePlates": [
+        "普通蛋糕盘",
+        "和风盘",
+        "多彩盘",
+        "蛋糕大盘",
+        "甜品盘",
+        "优雅盘",
+        "漆器盘",
+        "冠军盘",
+        "银河盘",
+        "宇宙盘"
+      ],
+      "upgrade": false,
+      "preSauce": "",
+      "usedSlots": 2,
+      "versionEvidence": "国际版/日文规则推导；雷霆 1.0.8 未实测",
+      "sourceScopes": [
+        "intl",
+        "jp"
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "id": "cn108",
+      "name": "雷霆国服 Android 1.0.8",
+      "description": "官方 TapTap 2024-03-15 版本。逐项游戏内可用性尚待确认。",
+      "source": "https://www.taptap.cn/app/60908"
+    },
+    {
+      "id": "cnother",
+      "name": "雷霆国服 · 其他版本 / iOS",
+      "description": "雷霆发行版；未指定具体构建。",
+      "source": "https://apps.apple.com/cn/app/id6456750465"
+    },
+    {
+      "id": "intl",
+      "name": "国际版 Bonbon Cakery",
+      "description": "国际版 Wiki 资料；具体构建及平台未逐项核对。",
+      "source": "https://kairosoft.wiki.gg/wiki/Ingredients_(Bonbon_Cakery)"
+    },
+    {
+      "id": "jp",
+      "name": "日文版 / 日文攻略环境",
+      "description": "日文攻略资料；未指定具体构建。",
+      "source": "https://wikiwiki.jp/kairoparknew/okashi/05"
+    },
+    {
+      "id": "legacycn",
+      "name": "旧国服 · 2020 年会员资料",
+      "description": "历史国服资料，不代表 2023 年上线的雷霆版。",
+      "source": "https://www.bilibili.com/video/BV1f64y1M7iw/"
+    },
+    {
+      "id": "unknown",
+      "name": "其他 / 版本未知",
+      "description": "仅参考资料及当前档案中的实测记录。"
+    }
+  ],
+  "catalogNotice": "图鉴收集国际版 68 种装饰/酱汁、26 种基底、10 种盘子，并另列旧国服会员 8 种基底及待核实项。数量不等于雷霆 1.0.8 的官方完整清单。"
+}

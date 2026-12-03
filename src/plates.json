@@ -2,51 +2,81 @@
   "普通蛋糕盘": {
     "size": "中盘",
     "cap": 3,
-    "desc": "初始可用；普通盘、蛋糕盘"
+    "desc": "初始可用；普通盘、蛋糕盘",
+    "en": "Cake Plate",
+    "unlockRef": "初始可用",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "和风盘": {
     "size": "中盘",
     "cap": 4,
-    "desc": "和式食材判定；和式盘"
+    "desc": "和式食材判定；和式盘",
+    "en": "Japanese Plate",
+    "unlockRef": "Local Grocer Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "多彩盘": {
     "size": "中盘",
     "cap": 4,
-    "desc": "前期较灵活；彩色盘"
+    "desc": "前期较灵活；彩色盘",
+    "en": "Colorful Plate",
+    "unlockRef": "Local Market Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "蛋糕大盘": {
     "size": "大盘",
     "cap": 4,
-    "desc": "可用大盘专属基底和装饰；大蛋糕盘"
+    "desc": "可用大盘专属基底和装饰；大蛋糕盘",
+    "en": "Cake Plate L",
+    "unlockRef": "Sunny Farm Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "甜品盘": {
     "size": "中盘",
     "cap": 5,
-    "desc": "初始食感较高（8）；甜点盘"
+    "desc": "初始食感较高（8）；甜点盘",
+    "en": "Dessert Plate",
+    "unlockRef": "Future Farm Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "优雅盘": {
     "size": "中盘",
     "cap": 6,
-    "desc": "适合较长的中盘配方；典雅盘"
+    "desc": "适合较长的中盘配方；典雅盘",
+    "en": "Elegant Plate",
+    "unlockRef": "Woody Farm Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "漆器盘": {
     "size": "大盘",
     "cap": 5,
-    "desc": "和式食材判定；漆盘、漆涂盘"
+    "desc": "和式食材判定；漆盘、漆涂盘",
+    "en": "Lacquer Plate",
+    "unlockRef": "Mall Mart Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "冠军盘": {
     "size": "大盘",
     "cap": 6,
-    "desc": "大盘高级基底及长配方；优胜盘"
+    "desc": "大盘高级基底及长配方；优胜盘",
+    "en": "Winner's Plate",
+    "unlockRef": "Castle Mart Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "银河盘": {
     "size": "中盘",
     "cap": 7,
-    "desc": "中盘装饰次数多；星河盘"
+    "desc": "中盘装饰次数多；星河盘",
+    "en": "Galactic Plate",
+    "unlockRef": "Bloom Farm Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   },
   "宇宙盘": {
     "size": "大盘",
     "cap": 7,
-    "desc": "高级基底及长配方；星空盘"
+    "desc": "高级基底及长配方；星空盘",
+    "en": "Cosmic Plate",
+    "unlockRef": "French Fields Lv.2",
+    "versionEvidence": "国际版 Wiki · 产地等级解锁参考，国服名称/版本待确认"
   }
 }

@@ -26,7 +26,7 @@ def main():
             trigger=open_picker(label);opt=page.locator('.picker-option[data-value="'+value+'"]');opt.tap();assert page.get_by_role('dialog').count()==0;assert trigger.get_attribute('aria-expanded')=='false';assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         choose('目标','比赛');assert page.evaluate('plannerGoal')=='比赛'
         choose('盘子','普通蛋糕盘');assert page.evaluate('plannerPlate')=='普通蛋糕盘'
-        choose('基底','巧克力蛋糕');assert page.evaluate('plannerBase')=='巧克力蛋糕'
+        choose('起始基底','巧克力蛋糕');assert page.evaluate('plannerBase')=='巧克力蛋糕'
         choose('可用状态','ready');assert page.evaluate('plannerStatus')=='ready'
         # Tap cancel must retain previous choice; tap backdrop must close without changing it.
         trigger=open_picker('可用状态');page.get_by_role('button',name='取消',exact=True).tap();assert page.evaluate('plannerStatus')=='ready';assert trigger.get_attribute('aria-expanded')=='false'
@@ -37,7 +37,7 @@ def main():
         page.get_by_role('button',name='进化路线',exact=True).tap();page.set_viewport_size({'width':230,'height':210});choose('起始基底','海绵蛋糕');choose('目标成品','歪罗蛋糕');assert page.evaluate('routeFrom==="海绵蛋糕"&&routeTo==="歪罗蛋糕"');assert page.locator('.recommend-card').count()==3
         # Long option lists must remain scrollable inside the fixed modal.
         open_picker('目标成品');lst=page.locator('.picker-options');assert lst.evaluate('e=>e.scrollHeight>e.clientHeight&&e.clientHeight>30');page.locator('.picker-option').last.tap();assert page.get_by_role('dialog').count()==0
-        page.set_viewport_size({'width':352,'height':430});page.get_by_role('button',name='配方推荐',exact=True).tap();open_picker('基底');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');
-        if os.environ.get('CAKE_SCREENSHOTS'):page.screenshot(path=str(Path(os.environ['CAKE_SCREENSHOTS'])/'CakeHelper-v0.3.1-picker.png'))
+        page.set_viewport_size({'width':352,'height':430});page.get_by_role('button',name='配方推荐',exact=True).tap();open_picker('起始基底');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');
+        if os.environ.get('CAKE_SCREENSHOTS'):page.screenshot(path=str(Path(os.environ['CAKE_SCREENSHOTS'])/'CakeHelper-v0.3.2-picker.png'))
         page.get_by_role('button',name='取消',exact=True).tap();assert not errors,errors;browser.close();print('PASS: all six picker types, touch taps without focus, scrolling at 230×210, cancel/backdrop, selection updates, native search stays on current page, no native select controls')
 if __name__=='__main__':main()
