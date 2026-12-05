@@ -17,14 +17,29 @@ MAGIC=b'APK Sig Block 42'
 ALG=0x0103 # RSASSA-PKCS1-v1_5 with SHA-256
 
 def merged_guide(src=ROOT/'src'):
-    data=json.loads((src/'guide.json').read_text());catalog=json.loads((src/'catalog.json').read_text());data['plates'].extend(catalog.get('unlockExamples',[]))
+    data=json.loads((src/'curated.json').read_text())
     ids=[x['id'] for group in data.values() for x in group];assert len(ids)==len(set(ids)), 'duplicate guide IDs'
+    plates=json.loads((src/'plates.json').read_text())
+    catalog=json.loads((src/'catalog.json').read_text())
+    envs={x['id'] for x in catalog['environments']};seen=set()
+    for group in data.values():
+        for x in group:
+            assert x.get('auditSource','').startswith('https://'), ('missing source',x['id'])
+            assert x.get('publishedEnvironments') and set(x['publishedEnvironments'])<=envs, ('invalid environment',x['id'])
+    for x in data['plates']:
+        plate=x.get('originalPlate'); assert plate in plates and x['compatiblePlates']==[plate], ('must use reported plate',x['id'])
+        assert x.get('auditLevel') in ('community','tested') and x.get('steps'), ('no speculative concrete recipe',x['id'])
+        assert x['usedSlots']==len(x['steps'])+bool(x.get('preSauce'))<=plates[plate]['cap']+1, ('invalid capacity',x['id'])
+        key=(plate,x['base'],x.get('preSauce',''),tuple(x['steps'])); assert key not in seen, ('duplicate recipe',x['id']); seen.add(key)
+    for x in data['recipes']:
+        assert not x.get('steps') and '食材示例' not in x['body'], ('category rule is not a concrete recipe',x['id'])
     return data
 
 def render(src=ROOT/'src'):
+    catalog=json.loads((src/'catalog.json').read_text());catalog.pop('unlockExamples',None);catalog.pop('unconfirmed',None);catalog['unconfirmed']=[]
     values={'CSS':(src/'guide.css').read_text(),'JS':(src/'planner.js').read_text()+'\n'+(src/'guide.js').read_text()}
     for key,name in [('DATA','guide.json'),('PLATES','plates.json'),('CATALOG','catalog.json')]:
-        values[key]=json.dumps(merged_guide(src) if key=='DATA' else json.loads((src/name).read_text()),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+        values[key]=json.dumps(merged_guide(src) if key=='DATA' else catalog if key=='CATALOG' else json.loads((src/name).read_text()),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     s=(src/'guide.html').read_text()
     for k,v in values.items():s=s.replace('/*__'+k+'__*/',v)
     return s.encode()
@@ -32,7 +47,7 @@ def render(src=ROOT/'src'):
 def patch_manifest(b,parallel):
     # Original AXML has UTF-8 strings. Fixed-length substitutions preserve offsets.
     assert b.count(b'0.1.5\x00')==1
-    b=b.replace(b'0.1.5\x00',b'0.3.3\x00')
+    b=b.replace(b'0.1.5\x00',b'0.3.4\x00')
     if parallel:
         assert b.count(b'com.cakehelper.overlay\x00')==1
         b=b.replace(b'com.cakehelper.overlay\x00',b'com.cakehelper.guide21\x00')
@@ -51,7 +66,7 @@ def patch_manifest(b,parallel):
                 _,nm,_,_,_,tp,value=struct.unpack_from('<IIIHBBI',b,a)
                 if nm==5:
                     assert tp==0x10 and value==6
-                    struct.pack_into('<I',b,a+16,11);return bytes(b)
+                    struct.pack_into('<I',b,a+16,12);return bytes(b)
             raise ValueError('versionCode missing')
         off+=size
     raise ValueError('manifest element missing')
@@ -109,7 +124,7 @@ def sign(b,key,cert):
     eocd=bytearray(b[e:]);struct.pack_into('<I',eocd,16,c+len(block));return b[:c]+block+b[c:e]+eocd
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.3.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--original',type=pathlib.Path,default=ROOT/'original/CakeHelper-v0.1.5.apk');p.add_argument('--key',type=pathlib.Path,default=ROOT/'local-signing.pem');p.add_argument('--out',type=pathlib.Path,default=ROOT/'dist/CakeHelper-v0.3.4.apk');p.add_argument('--same-package',action='store_true',help='Cannot install over original without original signing key');a=p.parse_args()
     key,cert=keypair(a.key);b=sign(unsigned(a.original,not a.same_package),key,cert);a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_bytes(b)
     print(f'{a.out} {len(b)} bytes SHA256 {hashlib.sha256(b).hexdigest()}')
 if __name__=='__main__':main()

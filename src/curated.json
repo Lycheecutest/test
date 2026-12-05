@@ -1,0 +1,1538 @@
+{
+  "combos": [
+    {
+      "id": "c4",
+      "name": "糖浆加成",
+      "body": "在基底上或装饰之后添加普通酱汁。",
+      "note": "提高美味度。",
+      "tags": [
+        "组合加成"
+      ],
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08 ; https://kairosoft.wiki.gg/wiki/Combos_(Bonbon_Cakery)"
+    },
+    {
+      "id": "c5",
+      "name": "超级糖浆",
+      "body": "先添加普通酱汁，再放装饰。",
+      "note": "提高三围。",
+      "tags": [
+        "组合加成"
+      ],
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08 ; https://kairosoft.wiki.gg/wiki/Combos_(Bonbon_Cakery)"
+    },
+    {
+      "id": "c3",
+      "name": "平衡加成",
+      "body": "大盘搭配可放入中盘的基底。",
+      "note": "提高分量。",
+      "tags": [
+        "组合加成"
+      ],
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08 ; https://kairosoft.wiki.gg/wiki/Combos_(Bonbon_Cakery)"
+    },
+    {
+      "id": "c19",
+      "name": "宇治金时",
+      "body": "豆沙与抹茶搭配。",
+      "note": "少量提高三围。",
+      "tags": [
+        "组合加成"
+      ],
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08 ; https://kairosoft.wiki.gg/wiki/Combos_(Bonbon_Cakery)"
+    },
+    {
+      "id": "c7",
+      "name": "美味口感",
+      "body": "使用至少两种食感值≥2的食材。",
+      "note": "提高美味度。",
+      "tags": [
+        "组合加成"
+      ],
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08 ; https://kairosoft.wiki.gg/wiki/Combos_(Bonbon_Cakery)"
+    },
+    {
+      "id": "c20",
+      "name": "酱汁与装饰交替",
+      "body": "先淋酱汁，再放装饰，交替添加。",
+      "note": "玩家制作奶油蛋糕时总结的三围提升方法。",
+      "tags": [
+        "制作技巧"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331"
+    },
+    {
+      "id": "c21",
+      "name": "巧克力系流行",
+      "body": "使用两份及以上巧克力系食材，可增加2月流行。",
+      "note": "巧克力蛋糕、萨赫蛋糕、歪罗蛋糕本身计入巧克力系。",
+      "tags": [
+        "流行"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/594036705162432400"
+    },
+    {
+      "id": "c22",
+      "name": "水果系流行",
+      "body": "使用水果、草莓和栗子类装饰，累计四份可提升春夏月份流行。",
+      "note": "椰果、粉色胡椒不计入这项流行条件；部分大盘水果与整颗栗子按两份计。",
+      "tags": [
+        "流行"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/594036705162432400"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "r1",
+      "name": "奶油蛋糕",
+      "body": "海绵蛋糕 → 奶油系 → 草莓系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r2",
+      "name": "华夫饼",
+      "body": "海绵蛋糕 → 精华系 → 砂糖系",
+      "note": "精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r3",
+      "name": "瑞士卷",
+      "body": "华夫饼 → 奶油系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r5",
+      "name": "泡芙",
+      "body": "华夫饼 → 砂糖系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r7",
+      "name": "甜甜圈",
+      "body": "海绵蛋糕 → 精华系 → 奶油系",
+      "note": "精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r9",
+      "name": "巧克力蛋糕",
+      "body": "海绵蛋糕 → 巧克力系 → 巧克力系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r10",
+      "name": "萨赫蛋糕",
+      "body": "巧克力蛋糕 → 巧克力系 → 巧克力系 → 巧克力系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r12",
+      "name": "巴伐露",
+      "body": "果冻 → 奶油系 → 水果系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "r14",
+      "name": "香草冰淇淋",
+      "body": "果冻 → 奶油系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r15",
+      "name": "沙冰",
+      "body": "香草冰淇淋 → 精华系 → 精华系 → 草莓系",
+      "note": "精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r16",
+      "name": "大芭菲",
+      "body": "香草冰淇淋 → 奶油系 → 草莓系 → 水果系 → 水果系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r17",
+      "name": "鲜奶冻",
+      "body": "果冻 → 精华系 → 奶油系",
+      "note": "精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r19",
+      "name": "稀有奶酪蛋糕",
+      "body": "馅饼 → 砂糖系 → 奶油系 → 奶油系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r24",
+      "name": "开罗番薯羊羹",
+      "body": "超大布丁 → 整颗栗子 → 栗子奶油 → 紫薯泥 → 砂糖系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother",
+        "intl",
+        "jp"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390 ; https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery) ; https://wikiwiki.jp/kairoparknew/okashi/08"
+    },
+    {
+      "id": "r201",
+      "name": "馅饼",
+      "body": "鲜奶冻 → 精华系 → 奶油系 → 奶油系",
+      "note": "使用大盘；精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r202",
+      "name": "布丁",
+      "body": "果冻 → 砂糖系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r203",
+      "name": "拿破仑千层",
+      "body": "泡芙 → 砂糖系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r204",
+      "name": "歪罗蛋糕",
+      "body": "萨赫蛋糕 → 巧克力系 → 巧克力系 → 巧克力系 → 砂糖系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r205",
+      "name": "裱花蛋糕",
+      "body": "蜂蜜奶香蛋糕 → 奶油系 → 奶油系 → 奶油系 → 水果系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r206",
+      "name": "马卡龙塔",
+      "body": "裱花蛋糕 → 金平糖或琥珀糖 → 奶油系 → 奶油系 → 砂糖系",
+      "note": "使用大盘。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r207",
+      "name": "提拉米苏",
+      "body": "巴伐利亚布丁 → 巧克力系 → 巧克力系 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r208",
+      "name": "巴伐利亚布丁",
+      "body": "果冻 → 樱桃 → 奶油系",
+      "note": "",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "intl"
+      ],
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)"
+    },
+    {
+      "id": "r209",
+      "name": "馅饼",
+      "body": "鲜奶冻 → 奶油系 → 精华系 → 奶油系",
+      "note": "使用大盘；精华系不要放在最后。",
+      "tags": [
+        "进化条件"
+      ],
+      "publishedEnvironments": [
+        "jp"
+      ],
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08"
+    }
+  ],
+  "examples": [],
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "草莓系",
+      "body": "大草莓、三瓣草莓、很多草莓、草莓酱",
+      "note": "",
+      "tags": [
+        "草莓系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "i2",
+      "name": "奶油系",
+      "body": "鲜奶油、装饰冰淇淋、王冠曲奇、打泡鲜奶、椰奶",
+      "note": "",
+      "tags": [
+        "奶油系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "i3",
+      "name": "巧克力系",
+      "body": "巧克力棒、超级巧克力、巧克力板、巧克力加工·极、薰衣草巧克力、巧克力、白银糖衣丸、巧克力喷剂、抹茶巧克力、黄金糖衣丸、巧克力卷、可可粉、咖啡浆、终极巧克力",
+      "note": "",
+      "tags": [
+        "巧克力系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "i4",
+      "name": "水果系",
+      "body": "哈密瓜、蓝莓、粉色胡椒、椰果、葡萄、樱桃、香蕉、水果山、猕猴桃、水果可丽饼、蓝莓酱、木莓酱、猕猴桃酱、热带水果酱",
+      "note": "",
+      "tags": [
+        "水果系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "i5",
+      "name": "砂糖系",
+      "body": "黄豆粉、星星曲奇、砂糖开罗、牛奶蛋糊、枫糖浆",
+      "note": "",
+      "tags": [
+        "砂糖系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "i7",
+      "name": "精华系",
+      "body": "香草精、玫瑰水、黑胡椒酱、浓缩巧克力",
+      "note": "精华系用于进化时不要放在最后。",
+      "tags": [
+        "精华系"
+      ],
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ],
+      "auditSource": "https://www.taptap.cn/moment/622149525133329390"
+    },
+    {
+      "id": "ji1",
+      "name": "草莓系",
+      "body": "大草莓、三瓣草莓、很多草莓、草莓酱",
+      "note": "",
+      "tags": [
+        "草莓系"
+      ],
+      "auditLevel": "review",
+      "auditNote": "原有规则/分类资料保留；具体国服构建未逐项核实。",
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)",
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ]
+    },
+    {
+      "id": "ji2",
+      "name": "奶油系",
+      "body": "鲜奶油、装饰奶油、王冠曲奇、装饰冰淇淋、无糖鲜奶油、打泡鲜奶、椰奶",
+      "note": "",
+      "tags": [
+        "奶油系"
+      ],
+      "auditLevel": "review",
+      "auditNote": "原有规则/分类资料保留；具体国服构建未逐项核实。",
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)",
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ]
+    },
+    {
+      "id": "ji5",
+      "name": "砂糖系",
+      "body": "黄豆粉、砂糖开罗、星星曲奇、黄莺黄豆粉、牛奶蛋糊、枫糖浆",
+      "note": "",
+      "tags": [
+        "砂糖系"
+      ],
+      "auditLevel": "review",
+      "auditNote": "原有规则/分类资料保留；具体国服构建未逐项核实。",
+      "auditSource": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)",
+      "publishedEnvironments": [
+        "intl",
+        "jp"
+      ]
+    }
+  ],
+  "plates": [
+    {
+      "id": "p1",
+      "name": "巧克力蛋糕·杏仁",
+      "body": "基底：巧克力蛋糕\n1. 超级巧克力 → 2. 超级巧克力 → 3. 杏仁",
+      "note": "超市≤5级；李耕夫收尾。",
+      "tags": [
+        "普通蛋糕盘",
+        "日常售卖",
+        "3次装饰"
+      ],
+      "plate": "普通蛋糕盘",
+      "base": "巧克力蛋糕",
+      "steps": [
+        "超级巧克力",
+        "超级巧克力",
+        "杏仁"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "普通蛋糕盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "普通蛋糕盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 3,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "果冻·奶巧搭配",
+      "body": "基底：果冻\n1. 打泡鲜奶 → 2. 超级巧克力 → 3. 打泡鲜奶",
+      "note": "无产地加成；李耕夫收尾。",
+      "tags": [
+        "普通蛋糕盘",
+        "日常售卖",
+        "3次装饰"
+      ],
+      "plate": "普通蛋糕盘",
+      "base": "果冻",
+      "steps": [
+        "打泡鲜奶",
+        "超级巧克力",
+        "打泡鲜奶"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "普通蛋糕盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "普通蛋糕盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 3,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "冰淇淋·草莓巧克力",
+      "body": "基底：香草冰淇淋\n1. 打泡鲜奶 → 2. 大草莓 → 3. 樱桃 → 4. 巧克力",
+      "note": "超市≤5级；李耕夫收尾。",
+      "tags": [
+        "和风盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "和风盘",
+      "base": "香草冰淇淋",
+      "steps": [
+        "打泡鲜奶",
+        "大草莓",
+        "樱桃",
+        "巧克力"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "和风盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "和风盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "巴伐露",
+      "body": "基底：果冻\n目标成品：巴伐利亚布丁\n1. 打泡鲜奶 → 2. 樱桃 → 3. 打泡鲜奶 → 4. 超级巧克力",
+      "note": "无产地加成；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "进化基底",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "果冻",
+      "steps": [
+        "打泡鲜奶",
+        "樱桃",
+        "打泡鲜奶",
+        "超级巧克力"
+      ],
+      "goal": "进化基底",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "巴伐利亚布丁",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "馅饼",
+      "body": "基底：鲜奶冻\n目标成品：馅饼\n1. 香草精 → 2. 星星曲奇 → 3. 打泡鲜奶 → 4. 打泡鲜奶",
+      "note": "网络农场2级；李耕夫收尾。",
+      "tags": [
+        "蛋糕大盘",
+        "日常售卖",
+        "4次装饰",
+        "大盘"
+      ],
+      "plate": "蛋糕大盘",
+      "base": "鲜奶冻",
+      "steps": [
+        "香草精",
+        "星星曲奇",
+        "打泡鲜奶",
+        "打泡鲜奶"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "蛋糕大盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "蛋糕大盘"
+      ],
+      "bigOnly": true,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "馅饼",
+      "unlockCandidate": true,
+      "auditLevel": "tested",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "cn108",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "奶冻·栗子曲奇",
+      "body": "基底：鲜奶冻\n1. 整颗栗子 → 2. 打泡鲜奶 → 3. 星星曲奇 → 4. 星星曲奇",
+      "note": "超市5级；水果系加成店员收尾。",
+      "tags": [
+        "多彩盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "鲜奶冻",
+      "steps": [
+        "整颗栗子",
+        "打泡鲜奶",
+        "星星曲奇",
+        "星星曲奇"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "冰淇淋·草莓椰果",
+      "body": "基底：香草冰淇淋\n1. 大草莓 → 2. 打泡鲜奶 → 3. 椰果 → 4. 椰果",
+      "note": "网络农场2级；不用李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "香草冰淇淋",
+      "steps": [
+        "大草莓",
+        "打泡鲜奶",
+        "椰果",
+        "椰果"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "千层派·奶油栗子",
+      "body": "基底：千层派\n1. 打泡鲜奶 → 2. 打泡鲜奶 → 3. 打泡鲜奶 → 4. 整颗栗子",
+      "note": "超市5级；李耕夫收尾。",
+      "tags": [
+        "和风盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "和风盘",
+      "base": "千层派",
+      "steps": [
+        "打泡鲜奶",
+        "打泡鲜奶",
+        "打泡鲜奶",
+        "整颗栗子"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "和风盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "和风盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "华夫饼·顾客好感",
+      "body": "基底：海绵蛋糕\n目标成品：华夫饼\n1. 香草精 → 2. 牛奶蛋糊 → 3. 整颗栗子 → 4. 草莓酱",
+      "note": "超市5级；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "刷好感/人气",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "海绵蛋糕",
+      "steps": [
+        "香草精",
+        "牛奶蛋糊",
+        "整颗栗子",
+        "草莓酱"
+      ],
+      "goal": "刷好感/人气",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "华夫饼",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "甜甜圈·贪嘴刘",
+      "body": "基底：甜甜圈\n1. 超级巧克力 → 2. 香草精 → 3. 大草莓 → 4. 草莓酱",
+      "note": "超市5级；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "刷好感/人气",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "甜甜圈",
+      "steps": [
+        "超级巧克力",
+        "香草精",
+        "大草莓",
+        "草莓酱"
+      ],
+      "goal": "刷好感/人气",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "泡芙·草莓",
+      "body": "基底：华夫饼\n目标成品：泡芙\n1. 星星曲奇 → 2. 打泡鲜奶 → 3. 草莓酱 → 4. 大草莓",
+      "note": "无产地加成；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "刷好感/人气",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "华夫饼",
+      "steps": [
+        "星星曲奇",
+        "打泡鲜奶",
+        "草莓酱",
+        "大草莓"
+      ],
+      "goal": "刷好感/人气",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "泡芙",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "泡芙·巧克力草莓",
+      "body": "基底：泡芙\n1. 超级巧克力 → 2. 三瓣草莓 → 3. 草莓酱 → 4. 草莓酱",
+      "note": "超市；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "刷好感/人气",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "泡芙",
+      "steps": [
+        "超级巧克力",
+        "三瓣草莓",
+        "草莓酱",
+        "草莓酱"
+      ],
+      "goal": "刷好感/人气",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "提拉米苏·奶巧",
+      "body": "基底：提拉米苏\n1. 打泡鲜奶 → 2. 超级巧克力 → 3. 打泡鲜奶",
+      "note": "产地不改变甜度和食感；李耕夫收尾。",
+      "tags": [
+        "普通蛋糕盘",
+        "日常售卖",
+        "3次装饰"
+      ],
+      "plate": "普通蛋糕盘",
+      "base": "提拉米苏",
+      "steps": [
+        "打泡鲜奶",
+        "超级巧克力",
+        "打泡鲜奶"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "普通蛋糕盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "普通蛋糕盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 3,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "鲜奶冻·粉色胡椒",
+      "body": "基底：果冻\n目标成品：鲜奶冻\n1. 香草精 → 2. 打泡鲜奶 → 3. 巧克力板 → 4. 粉色胡椒",
+      "note": "无产地加成；李耕夫收尾。",
+      "tags": [
+        "多彩盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "多彩盘",
+      "base": "果冻",
+      "steps": [
+        "香草精",
+        "打泡鲜奶",
+        "巧克力板",
+        "粉色胡椒"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "多彩盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "多彩盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "鲜奶冻",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/561846631490652629",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "巴伐露·草莓酱",
+      "body": "基底：果冻\n目标成品：巴伐利亚布丁\n1. 打泡鲜奶 → 2. 樱桃 → 3. 草莓酱 → 4. 白银糖衣丸",
+      "note": "李耕夫收尾。",
+      "tags": [
+        "和风盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "和风盘",
+      "base": "果冻",
+      "steps": [
+        "打泡鲜奶",
+        "樱桃",
+        "草莓酱",
+        "白银糖衣丸"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "和风盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "和风盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "巴伐利亚布丁",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "巧克力蛋糕",
+      "body": "基底：海绵蛋糕\n目标成品：巧克力蛋糕\n1. 巧克力 → 2. 白银糖衣丸 → 3. 巧克力",
+      "note": "王健芋收尾。",
+      "tags": [
+        "普通蛋糕盘",
+        "日常售卖",
+        "3次装饰"
+      ],
+      "plate": "普通蛋糕盘",
+      "base": "海绵蛋糕",
+      "steps": [
+        "巧克力",
+        "白银糖衣丸",
+        "巧克力"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "普通蛋糕盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "普通蛋糕盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 3,
+      "preSauce": "",
+      "target": "巧克力蛋糕",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "奶油蛋糕",
+      "body": "基底：海绵蛋糕\n目标成品：奶油蛋糕\n1. 打泡鲜奶 → 2. 大草莓 → 3. 草莓酱 → 4. 白银糖衣丸",
+      "note": "李耕夫收尾。",
+      "tags": [
+        "和风盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "和风盘",
+      "base": "海绵蛋糕",
+      "steps": [
+        "打泡鲜奶",
+        "大草莓",
+        "草莓酱",
+        "白银糖衣丸"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "和风盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "和风盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "奶油蛋糕",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p61",
+      "name": "瑞士卷·奶油巧克力",
+      "body": "基底：瑞士卷\n1. 打泡鲜奶 → 2. 巧克力板 → 3. 巧克力板 → 4. 黑胡椒酱 → 5. 抹茶粉",
+      "note": "兰栗田收尾。原作者建议使用无甜度加成的产地。",
+      "tags": [
+        "甜品盘",
+        "日常售卖",
+        "5次装饰"
+      ],
+      "plate": "甜品盘",
+      "base": "瑞士卷",
+      "steps": [
+        "打泡鲜奶",
+        "巧克力板",
+        "巧克力板",
+        "黑胡椒酱",
+        "抹茶粉"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "甜品盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "甜品盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 5,
+      "preSauce": "",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/411192532517521169",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p84",
+      "name": "开罗蛋糕·高售价",
+      "body": "空盘先淋：打泡鲜奶\n基底：开罗蛋糕\n1. 打泡鲜奶 → 2. 很多水果 → 3. 抹茶巧克力 → 4. 草莓酱 → 5. 整颗栗子",
+      "note": "花园牧场，无产地加成；降低卡路里的店员收尾。",
+      "tags": [
+        "冠军盘",
+        "日常售卖",
+        "6次装饰",
+        "大盘"
+      ],
+      "plate": "冠军盘",
+      "base": "开罗蛋糕",
+      "steps": [
+        "打泡鲜奶",
+        "很多水果",
+        "抹茶巧克力",
+        "草莓酱",
+        "整颗栗子"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "冠军盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "冠军盘"
+      ],
+      "bigOnly": true,
+      "usedSlots": 6,
+      "preSauce": "打泡鲜奶",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/706840579874489996",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p85",
+      "name": "歪罗蛋糕·高售价",
+      "body": "空盘先淋：打泡鲜奶\n基底：歪罗蛋糕\n1. 很多水果 → 2. 糖米糕 → 3. 粉色胡椒 → 4. 椰果 → 5. 粉色胡椒",
+      "note": "花园牧场，无产地加成；降低卡路里的店员收尾。",
+      "tags": [
+        "冠军盘",
+        "日常售卖",
+        "6次装饰",
+        "大盘"
+      ],
+      "plate": "冠军盘",
+      "base": "歪罗蛋糕",
+      "steps": [
+        "很多水果",
+        "糖米糕",
+        "粉色胡椒",
+        "椰果",
+        "粉色胡椒"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "冠军盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "冠军盘"
+      ],
+      "bigOnly": true,
+      "usedSlots": 6,
+      "preSauce": "打泡鲜奶",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/706840579874489996",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p86",
+      "name": "马卡龙塔·高售价",
+      "body": "空盘先淋：打泡鲜奶\n基底：马卡龙塔\n1. 打泡鲜奶 → 2. 很多水果 → 3. 王冠曲奇 → 4. 椰果 → 5. 薰衣草巧克力",
+      "note": "网络农场5级；降低卡路里的店员收尾。",
+      "tags": [
+        "冠军盘",
+        "日常售卖",
+        "6次装饰",
+        "大盘"
+      ],
+      "plate": "冠军盘",
+      "base": "马卡龙塔",
+      "steps": [
+        "打泡鲜奶",
+        "很多水果",
+        "王冠曲奇",
+        "椰果",
+        "薰衣草巧克力"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "冠军盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "冠军盘"
+      ],
+      "bigOnly": true,
+      "usedSlots": 6,
+      "preSauce": "打泡鲜奶",
+      "target": "",
+      "unlockCandidate": false,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/706840579874489996",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p138",
+      "name": "华夫饼·浓缩巧克力",
+      "body": "基底：海绵蛋糕\n目标成品：华夫饼\n1. 浓缩巧克力 → 2. 星星曲奇 → 3. 草莓酱",
+      "note": "李耕夫收尾。",
+      "tags": [
+        "普通蛋糕盘",
+        "日常售卖",
+        "3次装饰"
+      ],
+      "plate": "普通蛋糕盘",
+      "base": "海绵蛋糕",
+      "steps": [
+        "浓缩巧克力",
+        "星星曲奇",
+        "草莓酱"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "普通蛋糕盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "普通蛋糕盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 3,
+      "preSauce": "",
+      "target": "华夫饼",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p139",
+      "name": "泡芙·黄豆粉",
+      "body": "基底：华夫饼\n目标成品：泡芙\n1. 黄豆粉 → 2. 打泡鲜奶 → 3. 大草莓 → 4. 草莓酱",
+      "note": "李耕夫收尾。",
+      "tags": [
+        "和风盘",
+        "日常售卖",
+        "4次装饰"
+      ],
+      "plate": "和风盘",
+      "base": "华夫饼",
+      "steps": [
+        "黄豆粉",
+        "打泡鲜奶",
+        "大草莓",
+        "草莓酱"
+      ],
+      "goal": "日常售卖",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "和风盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "和风盘"
+      ],
+      "bigOnly": false,
+      "usedSlots": 4,
+      "preSauce": "",
+      "target": "泡芙",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/611374698378301331",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    },
+    {
+      "id": "p140",
+      "name": "歪罗蛋糕·连续进化",
+      "body": "基底：巧克力蛋糕\n目标成品：歪罗蛋糕\n1. 抹茶巧克力 → 2. 抹茶巧克力 → 3. 抹茶巧克力 → 4. 牛奶蛋糊 → 5. 抹茶巧克力 → 6. 抹茶巧克力 → 7. 抹茶巧克力",
+      "note": "第3次装饰进化为萨赫蛋糕；第7次进化为歪罗蛋糕。原作者未限定收尾店员。",
+      "tags": [
+        "宇宙盘",
+        "进化基底",
+        "7次装饰",
+        "大盘"
+      ],
+      "plate": "宇宙盘",
+      "base": "巧克力蛋糕",
+      "steps": [
+        "抹茶巧克力",
+        "抹茶巧克力",
+        "抹茶巧克力",
+        "牛奶蛋糊",
+        "抹茶巧克力",
+        "抹茶巧克力",
+        "抹茶巧克力"
+      ],
+      "goal": "进化基底",
+      "verified": true,
+      "upgrade": false,
+      "originalPlate": "宇宙盘",
+      "sourceType": "玩家配方",
+      "compatiblePlates": [
+        "宇宙盘"
+      ],
+      "bigOnly": true,
+      "usedSlots": 7,
+      "preSauce": "",
+      "target": "歪罗蛋糕",
+      "unlockCandidate": true,
+      "auditLevel": "community",
+      "auditSource": "https://www.taptap.cn/moment/591456838524862492",
+      "testedEnvironment": "",
+      "publishedEnvironments": [
+        "cn108",
+        "cnother"
+      ]
+    }
+  ]
+}
