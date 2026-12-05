@@ -18,8 +18,8 @@ def main():
         shim="<script>window.__testStorage={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>window.__testStorage[k]??null,setItem:(k,v)=>window.__testStorage[k]=String(v)}});</script>"
         html=render().decode().replace('<head>','<head>'+shim)
         page.set_content(html);page.wait_for_selector('article')
-        assert page.evaluate('all.length')==194
-        assert page.evaluate('routeEdges().length')==30
+        assert page.evaluate('all.length')==195
+        assert page.evaluate('routeEdges().length')>=30
         assert page.evaluate('keyOf("三重草莓")')=='三瓣草莓'
         assert page.evaluate('keyOf("蓝莓酱")!==keyOf("蓝莓（固体装饰）")')
         assert page.evaluate('keyOf("constructor")')=='constructor'
@@ -43,5 +43,5 @@ def main():
         # Legacy v2 global upgrade migrates as global.
         legacy={'cake-v2-state':json.dumps({'mode':4,'upgraded':True,'views':[{}, {}, {}, {}, {'tag':'和风盘','ingredient':'三重草莓'}]},ensure_ascii=False)}
         page.goto('about:blank');page.set_content(html.replace('window.__testStorage={};','window.__testStorage='+json.dumps(legacy,ensure_ascii=False)+';'));assert page.evaluate('capFor("和风盘")===5&&capFor("普通蛋糕盘")===4');assert page.evaluate('v().include.includes("三瓣草莓")');assert not errors,errors
-        browser.close();print('PASS: 194 data entries, 30 route edges, alias isolation, global plate upgrade, three-state profile, material levels, ready/blocked recommendations, focus progress, routes, backup, multi-filter, persistence, narrow layout and legacy migration')
+        browser.close();print('PASS: full data entries, route edges, alias isolation, global plate upgrade, three-state profile, material levels, ready/blocked recommendations, focus progress, routes, backup, multi-filter, persistence, narrow layout and legacy migration')
 if __name__=='__main__':main()

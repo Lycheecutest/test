@@ -38,6 +38,16 @@
       "name": "国际版基底进化规则",
       "url": "https://kairosoft.wiki.gg/wiki/Recipes_(Bonbon_Cakery)",
       "environment": "intl"
+    },
+    {
+      "name": "TapTap · 2024-12-28 中文基底配方对照",
+      "url": "https://www.taptap.cn/moment/622149525133329390",
+      "date": "2024-12-28"
+    },
+    {
+      "name": "TapTap · 2024-07-30 前期配方（馅饼）",
+      "url": "https://www.taptap.cn/moment/561846631490652629",
+      "date": "2024-07-30"
     }
   ],
   "materials": [
@@ -793,7 +803,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "赫萨蛋糕"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "甜甜圈",
@@ -823,7 +838,10 @@
         "intl",
         "cnother"
       ],
-      "versionEvidence": "国际版及雷霆官方游戏介绍提及；1.0.8 可用性待确认"
+      "versionEvidence": "国际版及雷霆官方游戏介绍提及；1.0.8 可用性待确认",
+      "aliases": [
+        "草莓蛋糕"
+      ]
     },
     {
       "name": "年轮蛋糕",
@@ -834,7 +852,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "蛋糕卷"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "开罗蛋糕",
@@ -845,7 +868,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "开罗番薯羊羹"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "提拉米苏",
@@ -865,7 +893,11 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "奶冻",
+        "意式奶冻"
+      ]
     },
     {
       "name": "超大布丁",
@@ -876,7 +908,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "大布丁"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "巴伐利亚布丁",
@@ -886,7 +923,10 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "巴伐露"
+      ]
     },
     {
       "name": "蜂蜜奶香蛋糕",
@@ -897,7 +937,10 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "稀有奶酪蛋糕"
+      ]
     },
     {
       "name": "歪罗蛋糕",
@@ -908,7 +951,9 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "裱花蛋糕",
@@ -919,7 +964,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "三层蛋糕"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "树干蛋糕",
@@ -929,7 +979,14 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "树桩年轮蛋糕",
+        "树干年轮蛋糕",
+        "圣诞树蛋糕"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "马卡龙塔",
@@ -940,18 +997,27 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
-      "name": "奶黄派",
+      "name": "馅饼",
       "en": "Tart",
       "kind": "基底",
       "bigOnly": true,
       "sourceScopes": [
+        "cn108",
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "用户报告雷霆国服 1.0.8 制作成功；2024 国服社区称馅饼。",
+      "rare": true,
+      "aliases": [
+        "奶黄派",
+        "水果挞"
+      ],
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "草莓冰沙",
@@ -961,7 +1027,10 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "沙冰"
+      ]
     },
     {
       "name": "大巴菲",
@@ -972,7 +1041,12 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "大芭菲"
+      ],
+      "rare": true,
+      "note": "国际版/日文资料：稀有基底可能仅上架一次；制作成品不等于获得可选库存。"
     },
     {
       "name": "拿破仑千层",
@@ -982,7 +1056,10 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "千层派"
+      ]
     },
     {
       "name": "瑞士卷",
@@ -992,7 +1069,10 @@
         "intl",
         "legacycn"
       ],
-      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实"
+      "versionEvidence": "国际版 / 旧中文资料有记录；雷霆 1.0.8 未逐项核实",
+      "aliases": [
+        "戚风卷"
+      ]
     },
     {
       "name": "华夫饼",
@@ -1107,8 +1187,8 @@
         "盘子适配参考",
         "进化基底",
         "规则推导",
-        "2次装饰",
-        "初始食材"
+        "初始食材",
+        "2次装饰"
       ],
       "plate": "",
       "originalPlate": "",
@@ -1139,7 +1219,11 @@
       "sourceScopes": [
         "intl",
         "jp"
-      ]
+      ],
+      "auditLevel": "rule",
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08",
+      "auditNote": "基底系别与参考表核对，具体用料和结果未经真机验证。",
+      "bigOnly": false
     },
     {
       "id": "p134",
@@ -1150,8 +1234,8 @@
         "盘子适配参考",
         "进化基底",
         "规则推导",
-        "2次装饰",
-        "初始食材"
+        "初始食材",
+        "2次装饰"
       ],
       "plate": "",
       "originalPlate": "",
@@ -1182,7 +1266,11 @@
       "sourceScopes": [
         "intl",
         "jp"
-      ]
+      ],
+      "auditLevel": "rule",
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08",
+      "auditNote": "基底系别与参考表核对，具体用料和结果未经真机验证。",
+      "bigOnly": false
     },
     {
       "id": "p135",
@@ -1193,8 +1281,8 @@
         "盘子适配参考",
         "进化基底",
         "规则推导",
-        "2次装饰",
-        "初始食材"
+        "初始食材",
+        "2次装饰"
       ],
       "plate": "",
       "originalPlate": "",
@@ -1225,7 +1313,11 @@
       "sourceScopes": [
         "intl",
         "jp"
-      ]
+      ],
+      "auditLevel": "rule",
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08",
+      "auditNote": "基底系别与参考表核对，具体用料和结果未经真机验证。",
+      "bigOnly": false
     },
     {
       "id": "p136",
@@ -1236,8 +1328,8 @@
         "盘子适配参考",
         "进化基底",
         "规则推导",
-        "2次装饰",
-        "初始食材"
+        "初始食材",
+        "2次装饰"
       ],
       "plate": "",
       "originalPlate": "",
@@ -1268,7 +1360,11 @@
       "sourceScopes": [
         "intl",
         "jp"
-      ]
+      ],
+      "auditLevel": "rule",
+      "auditSource": "https://wikiwiki.jp/kairoparknew/okashi/08",
+      "auditNote": "基底系别与参考表核对，具体用料和结果未经真机验证。",
+      "bigOnly": false
     }
   ],
   "environments": [
